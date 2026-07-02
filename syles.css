@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    background-color: #e8e6df;
+    color: #24231f;
+  }
+  
+  .wrapper {
+    text-align: center;
+    max-width: 420px;
+    padding: 2rem;
+  }
+  
+  h1 {
+    margin: 0 0 0.25rem;
+    letter-spacing: 0.05em;
+  }
+  
+  .tagline {
+    margin: 0 0 1.75rem;
+    opacity: 0.75;
+    font-style: italic;
+  }
+  
+  .switcher {
+    position: relative;
+    display: inline-block;
+  }
+  
+  #theme-switcher-button {
+    font-size: 1rem;
+    padding: 0.6rem 1.3rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    background-color: #24231f;
+    color: #f5f4ef;
+    transition: transform 0.15s ease;
+  }
+  
+  #theme-switcher-button:hover {
+    transform: translateY(-2px);
+  }
+  
+  #theme-dropdown {
+    list-style: none;
+    margin: 0.6rem 0 0;
+    padding: 0.4rem;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    min-width: 160px;
+    z-index: 10;
+  }
+  
+  #theme-dropdown li {
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: capitalize;
+    color: #24231f;
+  }
+  
+  #theme-dropdown li:hover {
+    background-color: #eeeeee;
+  }
+  
+  #theme-status {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    min-height: 1.2rem;
+  }
+  
+  /* Theme: Daybreak */
+  body.theme-daybreak {
+    background-color: #fdf1d6;
+    color: #6b4a1e;
+  }
+  
+  body.theme-daybreak #theme-switcher-button {
+    background-color: #e8a33d;
+    color: #3a2600;
+  }
+  
+  /* Theme: Nightfall */
+  body.theme-nightfall {
+    background-color: #12142b;
+    color: #e3e3f0;
+  }
+  
+  body.theme-nightfall #theme-switcher-button {
+    background-color: #4a4e8f;
+    color: #f0f0ff;
+  }
+  
+  body.theme-nightfall #theme-dropdown {
+    background-color: #1e2140;
+  }
+  
+  body.theme-nightfall #theme-dropdown li {
+    color: #e3e3f0;
+  }
+  
+  body.theme-nightfall #theme-dropdown li:hover {
+    background-color: #2b2f57;
+  }
+  
+  /* Theme: Meadow */
+  body.theme-meadow {
+    background-color: #e6f2e0;
+    color: #274a1c;
+  }
+  
+  body.theme-meadow #theme-switcher-button {
+    background-color: #5b8c4a;
+    color: #f2fbee;
+  }

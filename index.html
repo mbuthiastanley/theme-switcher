@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="wrapper">
+    <h1>Mood Board</h1>
+    <p class="tagline">Pick a mood, the page follows.</p>
+
+    <div class="switcher">
+      <button
+        id="theme-switcher-button"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="theme-dropdown"
+      >Switch Theme</button>
+
+      <ul id="theme-dropdown" role="menu" aria-labelledby="theme-switcher-button" hidden>
+        <li id="theme-daybreak" role="menuitem">daybreak</li>
+        <li id="theme-nightfall" role="menuitem">nightfall</li>
+        <li id="theme-meadow" role="menuitem">meadow</li>
+      </ul>
+    </div>
+
+    <p id="theme-status" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
